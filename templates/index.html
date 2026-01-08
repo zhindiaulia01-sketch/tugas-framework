@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<!-- 
+    <!DOCTYPE html> memberi tahu browser bahwa ini adalah dokumen HTML5.
+    HTML (HyperText Markup Language) adalah kerangka dari sebuah website.
+-->
+<html lang="id">
+
+<head>
+    <!-- Bagian <head> berisi informasi tentang halaman yang tidak terlihat langsung oleh pengunjung, seperti judul di tab browser dan link ke CSS. -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- Agar website responsif di HP -->
+    <title>Portofolio Zhindi Aulia ✨</title>
+
+    <!-- Menghubungkan file HTML ini dengan file CSS untuk styling -->
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+
+<body> 
+    
+   <nav class="navbar">
+    <div class="nav-container">
+        <h2 class="logo">ZhindiAulia</h2>
+        <ul class="nav-menu">
+            <li><a href="#about">About</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#experience">Experience</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#education">Education</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </div>
+</nav>
+
+`
+    <header>
+        <div class="container"> 
+            <p class="greeting floating-element">Halooo 👋</p>
+            <h1>Zhindi Aulia</h1>
+            <p>Let’s create something beautiful, together. ✨</p> 
+        </div>
+    </header>
+
+      <!-- Section: About Me -->
+    <div class="container">
+       <section id="about" class="card about-content section">
+         <h2>About Me 🤍</h2>
+        <img src="{{ url_for('static', filename='images/foto_indi.jpg') }}" alt="foto" class="profile-img">
+           <p><strong>Hi, I’m Zhindi</strong></p>
+             <br>
+             <p>Seorang yang suka menciptakan hal-hal sederhana yang punya makna. Aku percaya setiap detail itu punya cerita, dan setiap karya adalah cara baru untuk berbicara tanpa kata.</p>
+             <br>
+             <p>Aku menikmati proses eksplorasi, belajar hal baru, dan menuangkan kreativitas ke dalam sesuatu yang bisa dirasakan orang lain. Bagiku, keindahan itu hadir dari ketulusan, konsistensi, dan passion yang tidak pernah berhenti tumbuh.</p>
+             <br>
+            <p>Aku ingin terus berkembang , membuka ruang untuk inspirasi baru, dan membangun karya yang tidak hanya enak dilihat, tapi juga membawa perasaan.</p>
+      </section>
+
+        <!-- Section: Skills & Tools -->
+     <section id="skills" class="card section">
+    <h2>Skills & Tools 🎨</h2>
+    <div class="grid-container">
+        <div>
+            <h3>Skills</h3>
+            <ul class="skill-list">
+                <li>Komunikasi dasar yang baik</li>
+                <li>Teliti & bertanggung jawab</li>
+                <li>Kreatif dalam memecahkan masalah</li>
+                <li>Suka belajar hal baru</li>
+                <li>Manajemen waktu</li>
+                <li>Kerja sama dalam tim</li>
+                <li>Adaptasi cepat</li>
+            </ul>
+        </div>
+
+        <div>
+            <h3>Tools</h3>
+            <ul class="tool-list">
+                <li>Microsoft Word / Google Docs</li>
+                <li>Microsoft PowerPoint / Google Slides</li>
+                <li>Canva (basic)</li>
+                <li>CapCut (basic)</li>
+                <li>Email & Media Sosial</li>
+            </ul>
+        </div>
+    </div>
+</section>
+
+
+        <!-- Section: Experience -->
+ <section id="experience" class="card section">
+        <h2>Experience 🚀</h2>
+
+    <div class="timeline-item">
+        <h3>1. School Projects & Group Work</h3>
+        <p>Berperan aktif dalam berbagai proyek sekolah, mulai dari penyusunan laporan, pembuatan presentasi, hingga kerja kelompok. Terbiasa membagi tugas, berkoordinasi, dan menyelesaikan pekerjaan tepat waktu.</p>
+    </div>
+
+    <div class="timeline-item">
+        <h3>2. Event School Committee</h3>
+        <p>Menjadi bagian dari panitia acara sekolah, membantu dalam persiapan dan pelaksanaan kegiatan. Berkontribusi dalam pengaturan waktu, koordinasi tim, dan memastikan kegiatan berjalan lancar.</p>
+    </div>
+
+    <div class="timeline-item">
+        <h3>3. Class Representative / OSIS</h3>
+        <p>Mengembangkan kemampuan komunikasi dan kerja sama melalui kegiatan organisasi dan ekstrakurikuler. Terbiasa bekerja dalam tim dan mengelola tanggung jawab.</p>
+    </div>
+
+    <div class="timeline-item">
+        <h3>4. Personal Development</h3>
+        <p>Aktif belajar secara mandiri melalui internet, video tutorial, maupun pengalaman pribadi. Terbiasa mencoba hal baru dan meningkatkan kemampuan secara konsisten.</p>
+    </div>
+</section>
+
+
+        <!-- Section: Projects -->
+<section id="projects" class="card section">
+    <h2>Projects 📂</h2>
+
+    <div class="timeline-item">
+        <h3>1. Presentation & Visual Project</h3>
+        <p>Membuat berbagai presentasi dengan tampilan rapi dan terstruktur, menggunakan gaya yang jelas dan mudah dipahami.</p>
+    </div>
+
+    <div class="timeline-item">
+        <h3>2. Simple Design Project</h3>
+        <p>Mendesain poster, pamflet, atau layout sederhana untuk tugas menggunakan Canva atau tools dasar lainnya.</p>
+    </div>
+
+    <div class="timeline-item">
+        <h3>3. Documentation Project</h3>
+        <p>Mengerjakan dokumen dan laporan dengan format yang rapi, bahasa yang jelas, dan penyusunan data yang teratur.</p>
+    </div>
+
+    <div class="timeline-item">
+        <h3>4. Video Project</h3>
+        <p>Membuat video singkat untuk tugas presentasi atau kegiatan menggunakan kamera HP dan editing dasar.</p>
+    </div>
+
+    <div class="timeline-item">
+        <h3>5. Personal Growth Project</h3>
+        <p>Mencoba berbagai project kecil seperti menulis, foto sederhana, atau konten kecil-kecilan untuk mengembangkan kreativitas dan kemampuan baru.</p>
+    </div>
+</section>
+
+
+        <!-- Section: Education -->
+<section id="education" class="card section education">
+    <h2>Education 🎓</h2>
+    <h3>SMA Negeri 21 Gowa</h3>
+    <p>Jurusan IPA · Lulus 2024</p>
+</section>
+
+
+        <!-- Section: Contact -->
+ <section id="contact" class="card section">
+    <h2>Contact Me 💌</h2>
+    <div class="contact-links">
+        <a href="mailto:zhindiaulia01@gmail.com" class="contact-btn">Email</a>
+        <a href="https://wa.me/6281235352032" class="contact-btn">WhatsApp</a>
+        <a href="https://instagram.com/zhndii13_" class="contact-btn">Instagram</a>
+    </div>
+</section>
+
+<script>
+    document.addEventListener("DOMContentLoaded", () => {
+        const menuLinks = document.querySelectorAll('.nav-menu a');
+        const sections = document.querySelectorAll('.section');
+
+        // Sembunyikan semua section dulu
+        sections.forEach(sec => sec.style.display = "none");
+
+        // Tampilkan header duluan
+        document.querySelector("header").style.display = "block";
+
+        menuLinks.forEach(link => {
+            link.addEventListener("click", function(event) {
+                event.preventDefault();
+
+                const targetID = this.getAttribute("href").substring(1);
+                const targetSection = document.getElementById(targetID);
+
+                // Sembunyikan semua section
+                sections.forEach(sec => sec.style.display = "none");
+
+                // Tampilkan section yang diklik
+                if (targetSection) {
+                    targetSection.style.display = "block";
+                    targetSection.scrollIntoView({ behavior: "smooth" });
+                }
+            });
+        });
+    });
+</script>
+</body>
+</html>
